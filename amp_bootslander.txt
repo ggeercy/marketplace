@@ -80,16 +80,18 @@ define('SITE_BRAND', $titlebrand);
       <a href="<?php echo $final; ?>">Services</a>
     </nav>
     <div class="hero">
+    
       <amp-img src="<?php echo $banner; ?>" width="600" height="420" layout="responsive" alt="Happy Halloween castle under a full moon"></amp-img>
       <div class="hero-text"><?php echo $titlebrand; ?></div>
     </div>
     <div class="offer">
       <h1><?php echo $titlebrand; ?></h1>
+      <a class="btn" href="<?php echo $final; ?>">Daftar</a>
+      <a class="btn" href="<?php echo $final; ?>">Login</a>
       <h2><?php echo ucwords($title); ?></h2>
       <h3>Take 10% Off</h3>
       <p><?php echo $meta_description; ?></p>
-      <a class="btn" href="<?php echo $final; ?>">Daftar</a>
-      <a class="btn" href="<?php echo $final; ?>">Login</a>
+      
     </div>
     <div class="foot">
       <div>

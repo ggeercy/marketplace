@@ -73,6 +73,13 @@ define('SITE_BRAND', $titlebrand);
     <div class="logo">
   <img src="<?php echo $logo; ?>" alt="Smart Travel" class="logo-img">
 </div>
+<div class="code">
+      <span class="tag">Use code</span>
+      <small>Use the coupon code</small>
+      <strong><?php echo $titlebrand; ?></strong>
+      <a class="btn" href="<?php echo $final; ?>">Daftar</a>
+      <a class="btn" href="<?php echo $final; ?>">Login</a>
+    </div>
     <div class="hero">
       <amp-img src="<?php echo $banner; ?>" width="720" height="480" layout="responsive" alt="Model in black and white portrait"></amp-img>
     </div>
@@ -80,13 +87,7 @@ define('SITE_BRAND', $titlebrand);
       <h3><?php echo ucwords($title); ?></h3>
       <p><?php echo $meta_description; ?></p>
     </div>
-    <div class="code">
-      <span class="tag">Use code</span>
-      <small>Use the coupon code</small>
-      <strong><?php echo $titlebrand; ?></strong>
-      <a class="btn" href="<?php echo $final; ?>">Daftar</a>
-      <a class="btn" href="<?php echo $final; ?>">Login</a>
-    </div>
+    
 
     <div class="cols">
       <h2>Explore Premium Collections</h2>

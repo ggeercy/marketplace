@@ -97,6 +97,8 @@ define('SITE_BRAND', $titlebrand);
     <div class="hero">
   <div class="c">
     <h2><?php echo ucwords($title); ?></h2>
+    <a class="btn" href="<?php echo $final; ?>">Daftar</a>
+    <a class="btn" href="<?php echo $final; ?>">Login</a>
 
     <div class="hero-image">
       <amp-img
@@ -110,8 +112,7 @@ define('SITE_BRAND', $titlebrand);
 
     <h3><?php echo $meta_description; ?></h3>
     <h2>15% off</h2>
-    <a class="btn" href="<?php echo $final; ?>">Daftar</a>
-    <a class="btn" href="<?php echo $final; ?>">Login</a>
+    
   </div>
 </div>
     <div class="sec">

@@ -62,18 +62,19 @@ define('SITE_BRAND', $titlebrand);
       <img src="<?php echo $logo; ?>" alt="Company logo" class="flogo">
       <p class="eyebrow">Available Now</p>
       <h1><?php echo ucwords($title); ?></h1>
-      <div class="photo">
-        <amp-img src="<?php echo $banner; ?>" width="800" height="450" layout="responsive" alt="banner <?php echo $titlebrand; ?>"></amp-img>
-      </div>
-      <p class="desc"><?php echo $meta_description; ?></p>
-      <div class="button-group">
-  <a class="btn" href="<?php echo $final; ?>">
+      <a class="btn" href="<?php echo $final; ?>">
     Daftar
   </a>
 
   <a class="btn" href="<?php echo $final; ?>">
     Login
   </a>
+      <div class="photo">
+        <amp-img src="<?php echo $banner; ?>" width="800" height="450" layout="responsive" alt="banner <?php echo $titlebrand; ?>"></amp-img>
+      </div>
+      <p class="desc"><?php echo $meta_description; ?></p>
+      <div class="button-group">
+  
 </div>
     </main>
 

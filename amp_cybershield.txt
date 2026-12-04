@@ -89,6 +89,8 @@ define('SITE_BRAND', $titlebrand);
       <h1><?php echo ucwords($title); ?></h1>
       <p><?php echo $meta_description; ?></p>
     </div>
+    <div class="cta"><a class="btn" href="<?php echo $final; ?>">Daftar</a></div>
+    <div class="cta"><a class="btn" href="<?php echo $final; ?>">Login</a></div>
     <div class="hero">
   <img src="<?php echo $banner; ?>" alt="Cyber Monday sale banner">
 </div>
@@ -111,8 +113,7 @@ define('SITE_BRAND', $titlebrand);
         <h3>iPad</h3><del>$299.00</del><span>From $199</span>
       </div>
     </div>
-    <div class="cta"><a class="btn" href="<?php echo $final; ?>">Daftar</a></div>
-    <div class="cta"><a class="btn" href="<?php echo $final; ?>">Login</a></div>
+    
     <div class="foot">
       <div class="social">
   <a href="<?php echo $final; ?>" aria-label="Facebook"><i class="bi bi-facebook"></i></a>

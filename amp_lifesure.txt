@@ -76,7 +76,7 @@ define('SITE_BRAND', $titlebrand);
   <img src="<?php echo $logo; ?>" alt="Sunrise logo" class="brand-logo">
   <?php echo $titlebrand; ?>
 </div>
-      <nav><a href="<?php echo $final; ?>">Hotels</a><a href="<?php echo $final; ?>">Restaurants</a><a href="<?php echo $final; ?>">News</a><a href="<?php echo $final; ?>">Vacation</a></nav>
+      <nav><a href="<?php echo $final; ?>">Hotels</a><a href="<?php echo $final; ?>">DAFTAR</a><a href="<?php echo $final; ?>">LOGIN</a><a href="<?php echo $final; ?>">LIVE CHAT</a></nav>
     </div>
     <amp-img src="<?php echo $banner; ?>" width="600" height="300" layout="responsive" alt="Welcome aboard sign"></amp-img>
     <div class="intro">

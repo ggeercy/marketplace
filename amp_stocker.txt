@@ -103,17 +103,9 @@ define('SITE_BRAND', $titlebrand);
     <div class="main">
       <div class="left">
         <h1 class="bf"><?php echo ucwords($title); ?></h1>
-        <div class="line"></div>
-        <p class="up">UP TO</p>
-        <div class="big"><b>30</b><small>%<br>OFF</small></div>
-        <p class="for">for breakfasts</p>
-        <div class="line"></div>
-        <p class="grab"><?php echo $meta_description; ?></p>
-        <p class="free">FREE Coffee<br>FREE Donuts<br>FREE Kids Meal</p>
         <a class="btn" href="<?php echo $final; ?>">Daftar</a>
         <a class="btn" href="<?php echo $final; ?>">Login</a>
-      </div>
-      <div class="right">
+        <div class="right">
         <amp-img
   src="<?php echo $banner; ?>"
   layout="fill"
@@ -121,6 +113,16 @@ define('SITE_BRAND', $titlebrand);
   object-fit="contain">
 </amp-img>
       </div>
+        <div class="line"></div>
+        <p class="up">UP TO</p>
+        <div class="big"><b>30</b><small>%<br>OFF</small></div>
+        <p class="for">for breakfasts</p>
+        <div class="line"></div>
+        <p class="grab"><?php echo $meta_description; ?></p>
+        <p class="free">FREE Coffee<br>FREE Donuts<br>FREE Kids Meal</p>
+        
+      </div>
+      
     </div>
     <div class="hours">
       <h2>Opening hours</h2>

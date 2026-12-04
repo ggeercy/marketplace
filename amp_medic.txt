@@ -77,6 +77,7 @@ define('SITE_BRAND', $titlebrand);
         <a href="<?php echo $final; ?>">Men</a>
         <a href="<?php echo $final; ?>">Accessories</a>
       </nav>
+      
       <div class="photos">
   <amp-img
     src="<?php echo $banner; ?>"
@@ -86,15 +87,16 @@ define('SITE_BRAND', $titlebrand);
     alt="Woman in sportswear stretching">
   </amp-img>
 </div>
+<div class="btns">
+          <a class="btn" href="<?php echo $final; ?>">Daftar</a>
+          <a class="btn" href="<?php echo $final; ?>">Login</a>
+        </div>
       <div class="promo">
         <h3><?php echo ucwords($title); ?></h3>
         <small>Spend big, save more</small>
         <b>30% OFF</b>
         <div class="sub"><?php echo $meta_description; ?></div>
-        <div class="btns">
-          <a class="btn" href="<?php echo $final; ?>">Daftar</a>
-          <a class="btn" href="<?php echo $final; ?>">Login</a>
-        </div>
+        
       </div>
       <div class="photos">
         <amp-img src="https://cdn.jsdelivr.net/gh/ggeercy/medic@main/45321509521284801.jpg" width="240" height="240" layout="responsive" alt="Tennis player on court"></amp-img>

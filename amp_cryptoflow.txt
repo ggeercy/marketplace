@@ -228,18 +228,19 @@ define('SITE_BRAND', $titlebrand);
       <div class="logo">
   <img src="<?php echo $logo; ?>" alt="" class="logo-img">
 </div>
+<div class="coupon">
+        <small>Enjoy 10% off your purchase</small>
+        <strong>BIRTHDAY10</strong>
+        <a class="btn" href="<?php echo $final; ?>">Daftar</a>
+        <a class="btn" href="<?php echo $final; ?>">Login</a>
+      </div>
         <div class="orn">✦</div>
         <small>Wishing you a</small>
         <h2><?php echo ucwords($title); ?></h2>
         <p><?php echo $meta_description; ?></p>
         <amp-img src="<?php echo $banner; ?>" width="720" height="480" layout="responsive" alt="Friends celebrating a birthday with balloons and cake"></amp-img>
       </div>
-      <div class="coupon">
-        <small>Enjoy 10% off your purchase</small>
-        <strong>BIRTHDAY10</strong>
-        <a class="btn" href="<?php echo $final; ?>">Daftar</a>
-        <a class="btn" href="<?php echo $final; ?>">Login</a>
-      </div>
+      
       <div class="col">
         <h2>Explore Our Collections 🛍️</h2>
         <p>Discover the latest trends. Dress up your day and everything in between. From everyday basics to standout pieces, we have got your style covered.</p>
